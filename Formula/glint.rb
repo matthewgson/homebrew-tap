@@ -6,6 +6,12 @@ class Glint < Formula
   license "MIT"
   head "https://github.com/matthewgson/glint.git", branch: "main"
 
+  bottle do
+    root_url "https://github.com/matthewgson/homebrew-tap/releases/download/glint-0.1.0"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, arm64_tahoe: "4390b1677d5b5180a077b87cd6c04420f4395ef31a8dce1b4b1da981a29ef551"
+  end
+
   depends_on "rust" => :build
   depends_on macos: :ventura
 
