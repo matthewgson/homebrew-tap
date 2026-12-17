@@ -1,5 +1,5 @@
 class Glint < Formula
-  desc "Fast native macOS launcher with Claude Code built in"
+  desc "Fast native macOS launcher with Vim keybindings and Claude Code built in"
   homepage "https://github.com/matthewgson/glint"
   url "https://github.com/matthewgson/glint/archive/refs/tags/v0.1.1.tar.gz"
   sha256 "f8bb57d751d67120f9f921a4e69f0febbb11122e3b0b3237f1413f94eab62d97"
