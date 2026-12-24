@@ -16,6 +16,14 @@ brew install matthewgson/tap/tilescape
 brew services start tilescape
 ```
 
-Both come as ready-made bottles for macOS 26 on Apple silicon and are built
+**[Rebar](https://github.com/matthewgson/rebar)**, a status bar with Wi-Fi, Bluetooth and sound menus:
+
+```sh
+brew install matthewgson/tap/rebar
+brew install --cask font-jetbrains-mono-nerd-font   # its icons
+brew services start rebar
+```
+
+All come as ready-made bottles for macOS 26 on Apple silicon and are built
 from source elsewhere (about a minute), so there is no unsigned download for
 Gatekeeper to block.
