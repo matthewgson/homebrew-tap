@@ -2,7 +2,7 @@ class Keyhop < Formula
   desc "Mouse on your keyboard: grid, hints and free mode, even in password fields"
   homepage "https://github.com/matthewgson/keyhop"
   url "https://github.com/matthewgson/keyhop/archive/refs/tags/v0.1.1.tar.gz"
-  sha256 "74c993038c9b4067cc75f56f94e2ad4542622cc116c705967bb03d5a3b182940"
+  sha256 "a68ef95c7cc39dc9b0f90676d1ee56cf06a9e1b51b550fe3d356e11274a78ad6"
   license "MIT"
   head "https://github.com/matthewgson/keyhop.git", branch: "main"
 
