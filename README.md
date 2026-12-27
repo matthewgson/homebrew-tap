@@ -24,6 +24,13 @@ brew install --cask font-jetbrains-mono-nerd-font   # its icons
 brew services start rebar
 ```
 
+**[Keyhop](https://github.com/matthewgson/keyhop)**, the mouse on your keyboard, even in password fields:
+
+```sh
+brew install matthewgson/tap/keyhop
+brew services start keyhop
+```
+
 All come as ready-made bottles for macOS 26 on Apple silicon and are built
 from source elsewhere (about a minute), so there is no unsigned download for
 Gatekeeper to block.
