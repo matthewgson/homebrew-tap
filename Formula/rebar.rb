@@ -2,7 +2,7 @@ class Rebar < Formula
   desc "Fast, native status bar with Wi-Fi, Bluetooth and sound menus"
   homepage "https://github.com/matthewgson/rebar"
   url "https://github.com/matthewgson/rebar/archive/refs/tags/v0.1.4.tar.gz"
-  sha256 "f722f081a6a924daad31759a59e601f0a8d8bdc573265b9d4dd0390ebf461af6"
+  sha256 "63e8f126a000d2de207a7c5f3bcae7a9ad24596bf95cb1cc20dab460dab5b97f"
   license "MIT"
   head "https://github.com/matthewgson/rebar.git", branch: "main"
 
