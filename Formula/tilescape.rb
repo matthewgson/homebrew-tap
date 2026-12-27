@@ -2,7 +2,7 @@ class Tilescape < Formula
   desc "Fast, animated tiling window manager that reads AeroSpace configs"
   homepage "https://github.com/matthewgson/tilescape"
   url "https://github.com/matthewgson/tilescape/archive/refs/tags/v0.1.2.tar.gz"
-  sha256 "1bf2f5ecf808785f939bb93fff0aa2529a505606765800abe5c4451c9eebb613"
+  sha256 "e56325ad81839edecbf8b4e336ff4b67e14b516ef8d441bbe4139c460af9d93c"
   license "MIT"
   head "https://github.com/matthewgson/tilescape.git", branch: "main"
 
