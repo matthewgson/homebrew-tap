@@ -1,14 +1,14 @@
 class Rebar < Formula
   desc "Fast, native status bar with Wi-Fi, Bluetooth and sound menus"
   homepage "https://github.com/matthewgson/rebar"
-  url "https://github.com/matthewgson/rebar/archive/refs/tags/v0.1.4.tar.gz"
-  sha256 "63e8f126a000d2de207a7c5f3bcae7a9ad24596bf95cb1cc20dab460dab5b97f"
+  url "https://github.com/matthewgson/rebar/archive/refs/tags/v0.1.5.tar.gz"
+  sha256 "776f65b1ceee1d629c0075d5b7dec9d9cd4e45568a010608473eff3468bef47f"
   license "MIT"
   head "https://github.com/matthewgson/rebar.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/matthewgson/homebrew-tap/releases/download/rebar-0.1.4"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe: "dd75cd54f79ec2c15373d1e18888c1eec68e1ce773561723176c516ffa94677e"
+    root_url "https://github.com/matthewgson/homebrew-tap/releases/download/rebar-0.1.5"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe: "b165a1a1ba394c22842e2f9cb463ab644fcbc28b34f500eb78e136ff36396db3"
   end
 
   depends_on "rust" => :build
