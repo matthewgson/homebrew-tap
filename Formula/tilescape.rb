@@ -1,14 +1,14 @@
 class Tilescape < Formula
   desc "Fast, animated tiling window manager that reads AeroSpace configs"
   homepage "https://github.com/matthewgson/tilescape"
-  url "https://github.com/matthewgson/tilescape/archive/refs/tags/v0.1.2.tar.gz"
-  sha256 "e56325ad81839edecbf8b4e336ff4b67e14b516ef8d441bbe4139c460af9d93c"
+  url "https://github.com/matthewgson/tilescape/archive/refs/tags/v0.1.3.tar.gz"
+  sha256 "0148882cac7559353922dd25a0fb503e7cc48cc13ab690567eae6ab3e8e8545d"
   license "MIT"
   head "https://github.com/matthewgson/tilescape.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/matthewgson/homebrew-tap/releases/download/tilescape-0.1.2"
-    sha256 arm64_tahoe: "548352046501cfa83598639427f1b942a37434e7417a4695b9392700879b85d3"
+    root_url "https://github.com/matthewgson/homebrew-tap/releases/download/tilescape-0.1.3"
+    sha256 arm64_tahoe: "7aa8063fa3b4a3db7dba83ff9bef25897d05e0f1f76910289b84444f294e19eb"
   end
 
   depends_on "rust" => :build
