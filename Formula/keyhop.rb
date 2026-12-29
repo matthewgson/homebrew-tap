@@ -1,14 +1,14 @@
 class Keyhop < Formula
   desc "Mouse on your keyboard: grid, hints and free mode, even in password fields"
   homepage "https://github.com/matthewgson/keyhop"
-  url "https://github.com/matthewgson/keyhop/archive/refs/tags/v0.4.0.tar.gz"
-  sha256 "f10e977984cca165fc8fc7587834007069d8174ab11e1b03e01760bd7bf8f239"
+  url "https://github.com/matthewgson/keyhop/archive/refs/tags/v0.4.1.tar.gz"
+  sha256 "d3e0f556dd4e91a4727d87e08f60861a63895d94d4aa17c4d8a441e3c6d87c74"
   license "MIT"
   head "https://github.com/matthewgson/keyhop.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/matthewgson/homebrew-tap/releases/download/keyhop-0.4.0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe: "12c745d75ab39246ec1b98e0692983ee694f7549d746ed814c4f2e9d147063f6"
+    root_url "https://github.com/matthewgson/homebrew-tap/releases/download/keyhop-0.4.1"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe: "d35cbd498e9c7198fbc9e5bed7ed73efba8147dcfdf6ed78862d5c0c93b8827e"
   end
 
   depends_on "rust" => :build
