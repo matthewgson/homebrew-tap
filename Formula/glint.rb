@@ -1,15 +1,16 @@
 class Glint < Formula
   desc "Fast native macOS launcher with Vim keybindings and Claude Code built in"
   homepage "https://github.com/matthewgson/glint"
-  url "https://github.com/matthewgson/glint/archive/refs/tags/v0.1.3.tar.gz"
-  sha256 "8d12b8c42fb6b2dfa72c845b5413ff5d3f069a17e7fff0027844ac09847c7013"
+  url "https://github.com/matthewgson/glint/archive/refs/tags/v0.1.4.tar.gz"
+  sha256 "21b9c3df14ca49cceb236d808514df53d1c41bfa5c2748a631a2203f800875a4"
   license "MIT"
   head "https://github.com/matthewgson/glint.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/matthewgson/homebrew-tap/releases/download/glint-0.1.3"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe: "d566c2a91516bd42f1af7da18464bb3b426cb04fc38fa83c90d721a9f091d8f8"
+    root_url "https://github.com/matthewgson/homebrew-tap/releases/download/glint-0.1.4"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe: "0ad988199366aa35e15ba0b859c248b188f894eaa5194159a2db92c75cb278e3"
   end
+
 
 
 
