@@ -2,6 +2,13 @@
 
 Homebrew formulae for my macOS tools.
 
+Once on each Mac:
+
+```sh
+brew tap matthewgson/tap
+brew trust matthewgson/tap     # if your Homebrew has this command; otherwise it refuses to load the formulae
+```
+
 **[Glint](https://github.com/matthewgson/glint)**, a fast native launcher with Claude Code built in:
 
 ```sh
@@ -14,6 +21,7 @@ glint setup          # make it your ⌘Space launcher (undo: glint setup --undo)
 ```sh
 brew install matthewgson/tap/tilescape
 brew services start tilescape
+tilescape permissions     # shows where to allow it
 ```
 
 **[Rebar](https://github.com/matthewgson/rebar)**, a status bar with Wi-Fi, Bluetooth and sound menus:
@@ -29,6 +37,7 @@ brew services start rebar
 ```sh
 brew install matthewgson/tap/keyhop
 brew services start keyhop
+keyhop permissions     # shows where to allow it
 ```
 
 All come as ready-made bottles for macOS 26 on Apple silicon and are built

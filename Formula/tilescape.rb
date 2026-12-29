@@ -27,14 +27,19 @@ class Tilescape < Formula
       Start Tilescape now and at every login:
         brew services start tilescape
 
-      macOS asks for Accessibility (required) and Screen Recording (smooth
-      animations). Quit AeroSpace first if you use it: Tilescape reads its config.
+      Then allow it to move windows. This shows where:
+        tilescape permissions
+      (Privacy & Security > Accessibility; on macOS 27 the page is called
+      System & App Protection Override. Screen Recording is optional, for
+      smooth animations.)
+
+      Quit AeroSpace first if you use it: Tilescape reads its config.
     EOS
   end
 
   service do
     run [opt_prefix/"Tilescape.app/Contents/MacOS/tilescape", "daemon", "--answer-aerospace"]
-    keep_alive crashed: true
+    keep_alive successful_exit: false
     process_type :interactive
     log_path var/"log/tilescape.log"
     error_log_path var/"log/tilescape.log"

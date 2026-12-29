@@ -28,8 +28,12 @@ class Keyhop < Formula
       Start Keyhop now and at every login:
         brew services start keyhop
 
-      Then allow it in System Settings > Privacy & Security > Accessibility.
-      It needs that to hear its keys and to move the pointer.
+      Then allow it to hear its keys and to move the pointer. This shows where:
+        keyhop permissions
+      (Privacy & Security > Accessibility; on macOS 27 the page is called
+      System & App Protection Override.)
+
+      Quit Karabiner-Elements or Mouseless first if you use them.
 
       After an update:
         brew services restart keyhop
@@ -38,7 +42,7 @@ class Keyhop < Formula
 
   service do
     run [opt_prefix/"Keyhop.app/Contents/MacOS/keyhop", "daemon"]
-    keep_alive crashed: true
+    keep_alive successful_exit: false
     process_type :interactive
     log_path var/"log/keyhop.log"
     error_log_path var/"log/keyhop.log"
