@@ -8,7 +8,7 @@ class Keyhop < Formula
 
   bottle do
     root_url "https://github.com/matthewgson/homebrew-tap/releases/download/keyhop-0.4.2"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "91871907fa1e0af6daeb3a5087b27e8c9414f545756a06853a377b5f50b1e8f9"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe: "91871907fa1e0af6daeb3a5087b27e8c9414f545756a06853a377b5f50b1e8f9"
   end
 
   depends_on "rust" => :build
